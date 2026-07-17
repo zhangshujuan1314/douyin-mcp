@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "douyin": {
+      "command": "python",
+      "args": ["C:/Users/Administrator/douyin-mcp/server.py"],
+      "env": {
+        "DOUYIN_ACCESS_TOKEN": "your_access_token_here"
+      }
+    }
+  }
+}
